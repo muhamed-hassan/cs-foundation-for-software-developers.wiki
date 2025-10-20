@@ -6,8 +6,6 @@
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* [What is information technology](https://en.wikipedia.org/wiki/Information_technology)
-
 * [What is computing](https://en.wikipedia.org/wiki/Computing)
 
 * [What is computer science](https://en.wikipedia.org/wiki/Computer_science)
