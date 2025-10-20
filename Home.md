@@ -30,3 +30,8 @@
 * [What is software development](https://en.wikipedia.org/wiki/Software_development)
 
 * [What is software testing](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Software-testing)
+
+***
+
+![1443818646](https://github.com/user-attachments/assets/69228a06-fdec-4cff-985a-569a13ddd4c3)
+
