@@ -18,7 +18,7 @@
 
 * [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
 
-* [What is a computer Program](https://en.wikipedia.org/wiki/Computer_program)
+* [What is a computer program](https://en.wikipedia.org/wiki/Computer_program)
 
 * [What is a flow chart](https://en.wikipedia.org/wiki/Flowchart)
 
