@@ -12,6 +12,8 @@
 
 * [What is computer science](https://en.wikipedia.org/wiki/Computer_science)
 
+* [Overview on numbering systems](https://github.com/muhamed-hassan/numbering_systems)
+
 * [Inductive reasoning](https://en.wikipedia.org/wiki/Inductive_reasoning)
 
 * [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
