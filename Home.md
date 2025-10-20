@@ -1,3 +1,8 @@
+![12](https://github.com/user-attachments/assets/d5dfda22-4b92-4908-a12b-c86dd9246532)
+
+***
+***
+
 # Prerequisites:
 
 * [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
