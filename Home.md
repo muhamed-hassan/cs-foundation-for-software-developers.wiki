@@ -5,6 +5,8 @@
 
 # Prerequisites:
 
+* A human who is graduated from a LEGAL university holding a bachelor degree NOT as the countryside savage dogs globally AKA the fucken gibsy.
+
 * [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
 
 ***
