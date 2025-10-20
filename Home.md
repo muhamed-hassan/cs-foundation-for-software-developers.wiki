@@ -10,9 +10,9 @@
 
 * [What is computing](https://en.wikipedia.org/wiki/Computing)
 
-* [What is computer Science](https://en.wikipedia.org/wiki/Computer_science)
+* [What is computer science](https://en.wikipedia.org/wiki/Computer_science)
 
-* [Inductive Reasoning](https://en.wikipedia.org/wiki/Inductive_reasoning)
+* [Inductive reasoning](https://en.wikipedia.org/wiki/Inductive_reasoning)
 
 * [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
 
