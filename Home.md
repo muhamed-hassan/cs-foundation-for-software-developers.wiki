@@ -33,6 +33,12 @@
 
 * [What is software testing](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Software-testing)
 
+* [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
+
+  - [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
+
+* [Information Security](https://en.wikipedia.org/wiki/Information_security)
+
 ***
 
 ![1443818646](https://github.com/user-attachments/assets/69228a06-fdec-4cff-985a-569a13ddd4c3)
