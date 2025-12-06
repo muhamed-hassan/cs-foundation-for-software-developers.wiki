@@ -19,12 +19,6 @@
 
 * [Overview on numbering systems](https://github.com/muhamed-hassan/numbering_systems)
 
-* [Inductive reasoning](https://en.wikipedia.org/wiki/Inductive_reasoning)
-
-* [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
-
-* [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
-
 * [What is a computer program](https://en.wikipedia.org/wiki/Computer_program)
 
 * [What is a flow chart](https://en.wikipedia.org/wiki/Flowchart)
@@ -38,6 +32,12 @@
   - [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
 * [Information Security](https://en.wikipedia.org/wiki/Information_security)
+
+***
+
+### Where to go next: 
+
+You can start learning discrete mathematics.
 
 ***
 
