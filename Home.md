@@ -19,19 +19,27 @@
 
 * [Overview on numbering systems](https://github.com/muhamed-hassan/numbering_systems)
 
-* [What is a computer program](https://en.wikipedia.org/wiki/Computer_program)
-
-* [What is a flow chart](https://en.wikipedia.org/wiki/Flowchart)
-
 * [What is software development](https://en.wikipedia.org/wiki/Software_development)
-
-* [What is software testing](https://github.com/muhamed-hassan/introduction_to_computer_science/wiki/Software-testing)
 
 * [Information Privacy](https://en.wikipedia.org/wiki/Information_privacy)
 
   - [Confidentiality](https://en.wikipedia.org/wiki/Confidentiality)
 
 * [Information Security](https://en.wikipedia.org/wiki/Information_security)
+
+* [What is a computer program](https://en.wikipedia.org/wiki/Computer_program)
+
+* [What is a flow chart](https://en.wikipedia.org/wiki/Flowchart)
+
+* [What is software testing](https://github.com/muhamed-hassan/introduction_to_computer_science/wiki/Software-testing)
+
+* [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
+
+* [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
+
+* What is a [lab](https://en.wikipedia.org/wiki/Laboratory)?
+
+* What is a [lab notebook](https://en.wikipedia.org/wiki/Lab_notebook)?
 
 ***
 
