@@ -37,7 +37,7 @@
 
 ### Where to go next: 
 
-You can start learning discrete mathematics.
+You can start learning [discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics).
 
 ***
 
