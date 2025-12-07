@@ -33,8 +33,6 @@
 
 * [What is software testing](https://github.com/muhamed-hassan/introduction_to_computer_science/wiki/Software-testing)
 
-* [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
-
 * [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
 * What is a [lab](https://en.wikipedia.org/wiki/Laboratory)?
