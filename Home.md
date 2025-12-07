@@ -33,6 +33,13 @@
 
 * [What is software testing](https://github.com/muhamed-hassan/introduction_to_computer_science/wiki/Software-testing)
 
+* Software design principles
+  - [Code reuse](https://en.wikipedia.org/wiki/Code_reuse)
+  - [Single responsibility](https://en.wikipedia.org/wiki/Single-responsibility_principle)
+  - [Don't repeat yourself](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
+  - [Keep it simple, stupid](https://en.wikipedia.org/wiki/KISS_principle)
+  - [Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns)
+
 * [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
 * What is a [lab](https://en.wikipedia.org/wiki/Laboratory)?
