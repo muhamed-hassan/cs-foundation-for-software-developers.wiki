@@ -28,9 +28,6 @@
 * [Information Security](https://en.wikipedia.org/wiki/Information_security)
 
 ***
-
-![424959924-026385ab-115c-47ef-bebc-faec415d8cc7](https://github.com/user-attachments/assets/0b4b504a-098d-4d10-ac73-fabad3be57eb)
-
 ***
 
 ### Where to go next: 
