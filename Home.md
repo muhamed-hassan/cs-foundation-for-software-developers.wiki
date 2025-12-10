@@ -17,8 +17,6 @@
 
 * [What is computer science](https://en.wikipedia.org/wiki/Computer_science)
 
-* [Information technology benefits and usages in our lifes](https://en.wikipedia.org/wiki/Information_technology)
-
 * [Enterprise information system](https://en.wikipedia.org/wiki/Enterprise_information_system)
 
 * [Overview on numbering systems](https://github.com/muhamed-hassan/numbering_systems)
