@@ -19,7 +19,7 @@
 
 * [Enterprise information system](https://en.wikipedia.org/wiki/Enterprise_information_system)
 
-* [Overview on numbering systems](https://github.com/muhamed-hassan/numbering_systems)
+* [Overview on numbering systems](https://github.com/muhamed-hassan/introduction_to_computer_science/wiki/Numbering-systems)
 
 * [What is software development](https://en.wikipedia.org/wiki/Software_development)
 
