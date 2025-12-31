@@ -34,7 +34,7 @@
 ***
 ***
 
-### Where to go next: 
+# Where to go next: 
 
 You can start learning [discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics).
 
