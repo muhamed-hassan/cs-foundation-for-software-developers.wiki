@@ -13,15 +13,15 @@
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* [What is computing](https://en.wikipedia.org/wiki/Computing)
+* [What is computing?](https://en.wikipedia.org/wiki/Computing)
 
-* [What is computer science](https://en.wikipedia.org/wiki/Computer_science)
+* [What is computer science?](https://en.wikipedia.org/wiki/Computer_science)
 
 * [Enterprise information system](https://en.wikipedia.org/wiki/Enterprise_information_system)
 
 * [Overview on numbering systems](https://github.com/muhamed-hassan/introduction_to_computer_science/wiki/Numbering-systems)
 
-* [What is software development](https://en.wikipedia.org/wiki/Software_development)
+* [What is software development?](https://en.wikipedia.org/wiki/Software_development)
 
 * [Information privacy](https://en.wikipedia.org/wiki/Information_privacy)
 
@@ -30,6 +30,8 @@
 * [Information security](https://en.wikipedia.org/wiki/Information_security)
 
 * [Software documentation](https://en.wikipedia.org/wiki/Software_documentation)
+
+* [What is programming?](https://en.wikipedia.org/wiki/Computer_programming)
 
 ***
 ***
