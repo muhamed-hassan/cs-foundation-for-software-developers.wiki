@@ -62,11 +62,21 @@
 ***
 ***
 
-***
+# Operating systems:
 
-# Where to go next: 
+## Prerequisites:
 
-You can start learning [xxx]().
+* [Introduction to data structures and algorithms]().
+
+## Suggested references:
+
+* [Operating systems - wiki](https://en.wikipedia.org/wiki/Operating_system)
+
+* [Operating system concepts](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
+
+## Where to go next:
+
+You can start learning one of those courses: [digital circuits](https://github.com/muhamed-hassan/digital-circuits), or [computer networks](https://github.com/muhamed-hassan/computer-networks).
 
 ***
 ***
