@@ -2,16 +2,18 @@
 
 ***
 ***
+***
+***
 
-# Prerequisites:
+# Introduction to computer science:
+
+## Prerequisites:
 
 * A human who is an undergraduate or graduated from a LEGAL university holding a bachelor degree NOT as the countryside savage dogs globally AKA the fucken gibsy.
 
 * [Necessary amount of information technology knowledge for employees before work](https://github.com/muhamed-hassan/safe_planet/wiki/Necessary-amount-of-information-technology-knowledge-for-employees-before-work)
 
-***
-
-# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
+## [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [What is computing?](https://en.wikipedia.org/wiki/Computing)
 
@@ -36,10 +38,27 @@
 ***
 ***
 
+# Discrete mathematics:
+
+## Prerequisites:
+
+* Introduction to computer science
+
+## Suggested references:
+
+* [Discrete Mathematics - wikibook](https://en.wikibooks.org/wiki/Discrete_Mathematics/Print_version)
+
+* [Discrete Mathematics and its Applications](https://drive.google.com/file/d/11XSxahcXWvV-eYuCaufebVIHv8jg-jyc/view?usp=share_link)
+
+***
+
 # Where to go next: 
 
-You can start learning [discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics).
+You can start learning [xxx]().
 
+***
+***
+***
 ***
 
 ![1443818646](https://github.com/user-attachments/assets/69228a06-fdec-4cff-985a-569a13ddd4c3)
