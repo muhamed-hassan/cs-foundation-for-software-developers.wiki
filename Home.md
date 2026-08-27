@@ -53,7 +53,11 @@
 ***
 ***
 
+# [Introduction to data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro)
 
+## Prerequisites:
+
+* Discrete mathematics
 
 ***
 
