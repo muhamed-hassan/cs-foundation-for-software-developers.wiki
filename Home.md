@@ -57,7 +57,10 @@
 
 ## Prerequisites:
 
-* Discrete mathematics
+* [Discrete mathematics](https://github.com/muhamed-hassan/introduction_to_computer_science/wiki#discrete-mathematics)
+
+***
+***
 
 ***
 
