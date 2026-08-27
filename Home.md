@@ -42,13 +42,18 @@
 
 ## Prerequisites:
 
-* Introduction to computer science
+* [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science/wiki#introduction-to-computer-science)
 
 ## Suggested references:
 
 * [Discrete Mathematics - wikibook](https://en.wikibooks.org/wiki/Discrete_Mathematics/Print_version)
 
 * [Discrete Mathematics and its Applications](https://drive.google.com/file/d/11XSxahcXWvV-eYuCaufebVIHv8jg-jyc/view?usp=share_link)
+
+***
+***
+
+
 
 ***
 
