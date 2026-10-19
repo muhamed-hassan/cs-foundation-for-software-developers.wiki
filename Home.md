@@ -35,6 +35,9 @@
 
 * [What is programming?](https://en.wikipedia.org/wiki/Computer_programming)
 
+* What is a [programming paradigm?](https://simple.wikipedia.org/wiki/Programming_paradigm)
+  - [Object oriented programming paradigm ✅️ 🌍](https://simple.wikipedia.org/wiki/Object-oriented_programming) is the real used programming paradigm not the ones that belongs to science fiction movies 😻 🎊 🏳️‍🌈 💩 🌹 as functional programming paradigm 🤡 and reactive programming paradigm 🤡.
+
 ***
 ***
 
